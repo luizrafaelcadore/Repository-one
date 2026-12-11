@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Garagem teste</title>
+    <style>
+    body {
+        background-color: black;
+        color: white;
+    }
+    .carro {
+    background-color: #222;
+    padding: 20px;
+    margin: 20px;
+    border: 1px solid white;
+    border-radius: 10px;
+    width: 300px;
+text-align: center;
+}
+.carro img {
+    border-radius: 10px;
+}
+.carro {
+    transition: 0.3s;
+}
+
+.carro:hover {
+    transform: translateY(-8px);
+    border-color: #d4af37;
+    box-shadow: 0px 0px 15px #b8860b;
+}
+.garagem {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+a {
+    color: #00bfff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    color: white;
+    text-decoration: underline;
+}
+header {
+    text-align: center;
+    padding: 30px;
+    background-color: #151515;
+    border-bottom: 2px solid #555;
+}
+
+header h1 {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    letter-spacing: 5px;
+    color: #d4af37;
+    text-shadow: 0px 0px 12px #b8860b;
+}
+
+header p {
+    color: gray;
+}
+</style>
+
+</head>
+
+<body>
+    <header>
+    <h1>CLASSIC GARAGE</h1>
+    
+    <p>Uma coleção de lendas sobre rodas.</p>
+    </header>
+
+    <h2>Chevrolet</h2>
+
+    <div class="garagem">
+<div class="carro">
+    <h3>Impala 1967</h3>
+    <p>Oferecia motores de 6 cilindros e V8, com potências de 155 a 385 cv.</p>
+    <img src="impala.jpg" alt="Chevrolet Impala 1967" width="300">
+    <a href="https://pt.wikipedia.org/wiki/Chevrolet_Impala">
+        Ver historia do Impala
+    </a>
+</div>
+
+<div class="carro">
+    <h3>Opala SS</h3>
+    <p>oferecia motores 4 e 6 cilindros. O destaque era o 250-S de 4,1 litros, com 171 cv brutos, capaz de atingir aproximadamente 190 km/h.</p>
+    <img src="opala.jpg" alt="Chevrolet Opala SS" width="300">
+    <a href="https://pt.wikipedia.org/wiki/Chevrolet_Opala">
+        Ver historia do Opala
+    </a>
+</div>
+</div>
+
+<hr>
+
+<h2>Ford</h2>
+<div class="garagem">
+<div class="carro">
+    <h3>Mustang</h3>
+    <p>oferecia motores de 4 e 6 cilindros além dos V8</p>
+    <img src="mustang.jpg" alt="Ford Mustang" width="300">
+    <a href="https://en.wikipedia.org/wiki/Ford_Mustang_(second_generation)">
+        Ver historia do Mustang
+    </a>
+</div>
+</div>
+
+    </body>
+    </html>
+ 
